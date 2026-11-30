@@ -2149,6 +2149,121 @@
 {"id": "bc01def36bb941bf", "url": "https://doi.org/10.3390/e28121301", "source": "openalex", "reason": "score 0 < 2"}
 {"id": "b0e11e0e281171d1", "url": "https://doi.org/10.1038/s41746-026-03455-y", "source": "openalex", "reason": "score 0 < 2"}
 {"id": "928e965190dd8c05", "url": "https://doi.org/10.24875/riac.26000016", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "447af86c2a3c27de", "url": "https://pubmed.ncbi.nlm.nih.gov/43107601/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "78b765dee265f322", "url": "https://pubmed.ncbi.nlm.nih.gov/43107584/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "46de8c778878686f", "url": "https://pubmed.ncbi.nlm.nih.gov/43107393/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "9e6e2c87f8f2457d", "url": "https://pubmed.ncbi.nlm.nih.gov/43106369/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "b76ca9e32245a624", "url": "https://pubmed.ncbi.nlm.nih.gov/43109117/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "ae55c3c5032a5499", "url": "https://pubmed.ncbi.nlm.nih.gov/43107594/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "967cb3eb68ac0c4a", "url": "https://pubmed.ncbi.nlm.nih.gov/43107654/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "26d69c7d5ee0e2b0", "url": "https://pubmed.ncbi.nlm.nih.gov/43106661/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "e3892b1415bf4e74", "url": "https://pubmed.ncbi.nlm.nih.gov/43106630/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "481940be5eb46b18", "url": "https://pubmed.ncbi.nlm.nih.gov/43106258/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "41ece82dfb9c3cf3", "url": "https://doi.org/10.64898/2026.11.20.26368561", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "f5d32e4c0d75bb52", "url": "https://doi.org/10.64898/2026.11.22.26368632", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "bb5ac4fbff9785ec", "url": "https://doi.org/10.64898/2026.11.19.26368532", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "5b58a8b517561fc9", "url": "http://arxiv.org/abs/2611.37936v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a24aa39c24e53d7f", "url": "http://arxiv.org/abs/2611.37932v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "5c364b13d6d0617f", "url": "http://arxiv.org/abs/2611.37891v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "b1eae60156e36033", "url": "http://arxiv.org/abs/2611.37846v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "1a5a14764a615671", "url": "http://arxiv.org/abs/2611.37825v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "32ca5936abee4873", "url": "http://arxiv.org/abs/2611.37798v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "e70f267838b6124c", "url": "http://arxiv.org/abs/2611.37759v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "f9291ca72f90fb80", "url": "http://arxiv.org/abs/2611.37754v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "46aba593fb18af5b", "url": "http://arxiv.org/abs/2611.37746v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "26e9c67ffc367f4d", "url": "http://arxiv.org/abs/2611.37737v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "1f2d9913ef092333", "url": "http://arxiv.org/abs/2611.37946v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "01364c46e8152572", "url": "http://arxiv.org/abs/2611.37941v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "896695c737c1781e", "url": "http://arxiv.org/abs/2611.37940v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "a24aa39c24e53d7f", "url": "http://arxiv.org/abs/2611.37932v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "f62f7c049d7edf6b", "url": "http://arxiv.org/abs/2611.37928v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "f7b5e8d99e6e8000", "url": "http://arxiv.org/abs/2611.37925v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "14a6c39000710f91", "url": "http://arxiv.org/abs/2611.37912v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "995c8a90778edabd", "url": "http://arxiv.org/abs/2611.37904v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "0ce44c418bd03af6", "url": "http://arxiv.org/abs/2611.37898v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "5c364b13d6d0617f", "url": "http://arxiv.org/abs/2611.37891v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a7331300512ed6b8", "url": "http://arxiv.org/abs/2611.37952v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "29cf183e5d0aa5c6", "url": "http://arxiv.org/abs/2611.37950v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "5b58a8b517561fc9", "url": "http://arxiv.org/abs/2611.37936v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a3e981db48b9f49a", "url": "http://arxiv.org/abs/2611.37929v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "62610908593c633f", "url": "http://arxiv.org/abs/2611.37927v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "e7f65e0a6541dc43", "url": "http://arxiv.org/abs/2611.37924v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "e62ac8c4a64656b7", "url": "http://arxiv.org/abs/2611.37923v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "65776aa0a1590902", "url": "http://arxiv.org/abs/2611.37922v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "f0d625424bc8ab5b", "url": "http://arxiv.org/abs/2611.37903v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "7acfce34ef1f47b3", "url": "http://arxiv.org/abs/2611.37955v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "72b7d3b932a0bde4", "url": "http://arxiv.org/abs/2611.37954v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "1f2d9913ef092333", "url": "http://arxiv.org/abs/2611.37946v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "01364c46e8152572", "url": "http://arxiv.org/abs/2611.37941v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "9ce9bf62f66e7d64", "url": "http://arxiv.org/abs/2611.37917v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "dabd7c0e5e4ebd03", "url": "http://arxiv.org/abs/2611.37915v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "43be9f31119be3ea", "url": "http://arxiv.org/abs/2611.37909v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "7079ed24996dd012", "url": "http://arxiv.org/abs/2611.37888v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "03c123045f55ec89", "url": "http://arxiv.org/abs/2611.37899v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "152e208289bf8cd7", "url": "http://arxiv.org/abs/2611.37815v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "4a5d16183b0d3a00", "url": "http://arxiv.org/abs/2611.37785v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "3a8f2214c891fa4c", "url": "http://arxiv.org/abs/2611.37766v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "e70f267838b6124c", "url": "http://arxiv.org/abs/2611.37759v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "f9291ca72f90fb80", "url": "http://arxiv.org/abs/2611.37754v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "6d470985b221a943", "url": "http://arxiv.org/abs/2611.37666v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "7a6d029a216b25dd", "url": "http://arxiv.org/abs/2611.37656v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a7331300512ed6b8", "url": "http://arxiv.org/abs/2611.37952v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "29cf183e5d0aa5c6", "url": "http://arxiv.org/abs/2611.37950v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a24aa39c24e53d7f", "url": "http://arxiv.org/abs/2611.37932v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "62610908593c633f", "url": "http://arxiv.org/abs/2611.37927v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "d37ccba534dc78c7", "url": "http://arxiv.org/abs/2611.37926v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "c9f3ca9d06a8ebec", "url": "http://arxiv.org/abs/2611.37919v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "9ce9bf62f66e7d64", "url": "http://arxiv.org/abs/2611.37917v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "22aefcf902fb7d98", "url": "http://arxiv.org/abs/2611.37905v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "f0d625424bc8ab5b", "url": "http://arxiv.org/abs/2611.37903v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "9d7aa3161a07653c", "url": "http://arxiv.org/abs/2611.37902v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "e6e737cf52d0c547", "url": "http://arxiv.org/abs/2611.37921v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "4a5d16183b0d3a00", "url": "http://arxiv.org/abs/2611.37785v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "6df4a4c422bd4fa4", "url": "http://arxiv.org/abs/2611.37612v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a732de6270edd9db", "url": "http://arxiv.org/abs/2611.37562v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "8b4251df2e0ec790", "url": "http://arxiv.org/abs/2611.37501v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "557de27f272d42a2", "url": "http://arxiv.org/abs/2611.37484v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "d793deefb0fbc65a", "url": "http://arxiv.org/abs/2611.37450v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "4f16f1fc0c0db769", "url": "http://arxiv.org/abs/2611.37437v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "9a4c5d0c980aa240", "url": "http://arxiv.org/abs/2611.37431v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "1f2d9913ef092333", "url": "http://arxiv.org/abs/2611.37946v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "64484d9199cf926e", "url": "http://arxiv.org/abs/2611.37944v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "f7b5e8d99e6e8000", "url": "http://arxiv.org/abs/2611.37925v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "e9310fe490db80bc", "url": "http://arxiv.org/abs/2611.37873v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "3a8f2214c891fa4c", "url": "http://arxiv.org/abs/2611.37766v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "d0770f7dc5452a41", "url": "http://arxiv.org/abs/2611.37761v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "e70f267838b6124c", "url": "http://arxiv.org/abs/2611.37759v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "5cf4e775a4dcc882", "url": "http://arxiv.org/abs/2611.37736v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "25303b21d4053ebe", "url": "http://arxiv.org/abs/2611.37695v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a7d6976d10576245", "url": "http://arxiv.org/abs/2611.37953v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "d756bf5adca3ed66", "url": "http://arxiv.org/abs/2611.37949v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "64484d9199cf926e", "url": "http://arxiv.org/abs/2611.37944v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "0e6ed9f120e0ed75", "url": "http://arxiv.org/abs/2611.37942v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "12ff750a996a9324", "url": "http://arxiv.org/abs/2611.37937v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a3e981db48b9f49a", "url": "http://arxiv.org/abs/2611.37929v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "65776aa0a1590902", "url": "http://arxiv.org/abs/2611.37922v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a7d6976d10576245", "url": "http://arxiv.org/abs/2611.37953v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "8176be5e7f9a42f4", "url": "http://arxiv.org/abs/2611.37947v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "d47ff4ab34dafd54", "url": "http://arxiv.org/abs/2611.37943v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "0e6ed9f120e0ed75", "url": "http://arxiv.org/abs/2611.37942v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "896695c737c1781e", "url": "http://arxiv.org/abs/2611.37940v1", "source": "arxiv", "reason": "score 1 < 2"}
+{"id": "5b58a8b517561fc9", "url": "http://arxiv.org/abs/2611.37936v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "05875a921c2aa0ef", "url": "http://arxiv.org/abs/2611.37934v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "a3e981db48b9f49a", "url": "http://arxiv.org/abs/2611.37929v1", "source": "arxiv", "reason": "score 0 < 2"}
+{"id": "1c76bbd5d5b676e9", "url": "https://doi.org/10.1038/s44321-026-00557-8", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "85708aae451e8342", "url": "https://doi.org/10.3389/fimmu.2026.1978601", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "5d1a9319f190b9bb", "url": "https://doi.org/10.54105/ijee.b1874.06021126", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "bf4ed5c4340a210c", "url": "https://doi.org/10.1080/23311932.2026.2752648", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "07984ab35e35b2a5", "url": "https://doi.org/10.1021/acs.nanolett.6c04231", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "7adf83333cabc05e", "url": "https://openalex.org/W7240837096", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "1116712165f91467", "url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss", "source": "stat", "reason": "score 1 < 2"}
+{"id": "58d48a9a4e8c067e", "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss", "source": "stat", "reason": "score 0 < 2"}
+{"id": "a9d0c800c2edaea1", "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss", "source": "stat", "reason": "score 0 < 2"}
+{"id": "a553e0c673ef61e6", "url": "https://pubmed.ncbi.nlm.nih.gov/42725532/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "42606e331e3edb83", "url": "https://pubmed.ncbi.nlm.nih.gov/43073151/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "0ae23183821a311b", "url": "https://pubmed.ncbi.nlm.nih.gov/43070506/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "cd0bb6ad1b16143d", "url": "https://pubmed.ncbi.nlm.nih.gov/43071199/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "860c18de9da7856e", "url": "https://pubmed.ncbi.nlm.nih.gov/43073601/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "b7ba75b61aac9eeb", "url": "https://pubmed.ncbi.nlm.nih.gov/43084506/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "f811ef35ab18f571", "url": "https://pubmed.ncbi.nlm.nih.gov/43084618/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "6ccc5dd460e36a4f", "url": "https://pubmed.ncbi.nlm.nih.gov/43085139/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -2193,6 +2308,7 @@
 {"id": "c87a24ce46b65d84", "url": "https://pubmed.ncbi.nlm.nih.gov/43104532/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "d21cde3ce821d273", "url": "https://pubmed.ncbi.nlm.nih.gov/43103345/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "26ee68277c42a8ae", "url": "https://pubmed.ncbi.nlm.nih.gov/43104745/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "650c741b228bde3f", "url": "https://pubmed.ncbi.nlm.nih.gov/43107553/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "873bf7962cf77116", "url": "https://pubmed.ncbi.nlm.nih.gov/43018681/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "700027d3aae50505", "url": "https://pubmed.ncbi.nlm.nih.gov/43012712/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "b3423d11b30f0881", "url": "https://pubmed.ncbi.nlm.nih.gov/43022476/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -2209,8 +2325,10 @@
 {"id": "77ac0bd86aee6d6e", "url": "https://pubmed.ncbi.nlm.nih.gov/43020024/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "c1615226d3cbc636", "url": "https://pubmed.ncbi.nlm.nih.gov/43020953/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "66f81e5ce00fa46c", "url": "https://pubmed.ncbi.nlm.nih.gov/43020260/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "2d9097715d2fce57", "url": "https://doi.org/10.1186/s11671-026-05130-3", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "031221e6d416a738", "url": "https://pubmed.ncbi.nlm.nih.gov/43024681/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "c9a1b0cea7360d8d", "url": "https://pubmed.ncbi.nlm.nih.gov/43024324/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "186c5e71bd14f99f", "url": "https://doi.org/10.1002/advs.202600019", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "f3776fdff542e7fd", "url": "https://pubmed.ncbi.nlm.nih.gov/43031427/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "81295f8e5fa5d844", "url": "https://doi.org/10.1371/journal.ppat.1014804", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "711a0fb612d9bc08", "url": "https://doi.org/10.1038/s44385-026-00124-3", "source": "openalex", "reason": "tope por fuente/total"}
@@ -2329,6 +2447,9 @@
 {"id": "c984b07d35345e2f", "url": "https://doi.org/10.1038/s41556-026-02131-3", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "c984b07d35345e2f", "url": "https://doi.org/10.1038/s41556-026-02131-3", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "c984b07d35345e2f", "url": "https://doi.org/10.1038/s41556-026-02131-3", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "1277f1e080eaa81c", "url": "https://pubmed.ncbi.nlm.nih.gov/43106269/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "16068a9bcd45a6be", "url": "https://doi.org/10.1186/s13705-026-00623-6", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "5a4d0abd7d900bbc", "url": "https://doi.org/10.1111/tan.71070", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "ae90bc5d4fcc97dd", "url": "https://pubmed.ncbi.nlm.nih.gov/43023242/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "53202683fe4c9905", "url": "https://pubmed.ncbi.nlm.nih.gov/43022808/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "0a3123763d3188b5", "url": "https://pubmed.ncbi.nlm.nih.gov/43021951/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -2530,6 +2651,17 @@
 {"id": "f2121f4b3dc60edb", "url": "https://doi.org/10.1016/j.xcrp.2026.103674", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "5bd7cb6b77359946", "url": "https://doi.org/10.1071/ma26064", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "b92113f826832731", "url": "https://doi.org/10.1038/s41556-026-02141-1", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "7b67860618061215", "url": "https://pubmed.ncbi.nlm.nih.gov/43107851/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "21c26e77dbbb036a", "url": "https://pubmed.ncbi.nlm.nih.gov/43107579/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "22a84e561c25b66c", "url": "https://pubmed.ncbi.nlm.nih.gov/43108067/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "5d32ba35353a6547", "url": "https://pubmed.ncbi.nlm.nih.gov/43108518/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "fe184b459fa90c44", "url": "https://pubmed.ncbi.nlm.nih.gov/43107574/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "533ccb1879d27d15", "url": "https://pubmed.ncbi.nlm.nih.gov/43106553/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "d7548248f1fbe8f8", "url": "http://arxiv.org/abs/2611.37799v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "6effb5f134b99f90", "url": "http://arxiv.org/abs/2611.37948v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "6effb5f134b99f90", "url": "http://arxiv.org/abs/2611.37948v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "f69a26edf5df140b", "url": "https://doi.org/10.1145/3844947", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "f69a26edf5df140b", "url": "https://doi.org/10.1145/3844947", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "ac2674c7f8b10a2a", "url": "https://pubmed.ncbi.nlm.nih.gov/43022632/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "5c24ef8b4f471a31", "url": "https://pubmed.ncbi.nlm.nih.gov/43021680/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "cf7df34b3ae28db3", "url": "https://pubmed.ncbi.nlm.nih.gov/43020056/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -2554,6 +2686,7 @@
 {"id": "2306ebe1f4a069a1", "url": "https://pubmed.ncbi.nlm.nih.gov/43023445/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "2269d08c84f60b38", "url": "https://pubmed.ncbi.nlm.nih.gov/43021490/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "b588dbd9d2ead003", "url": "https://pubmed.ncbi.nlm.nih.gov/43021171/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "1b22e05ccf0ff97c", "url": "http://arxiv.org/abs/2611.17299v1", "source": "arxiv", "reason": "tope por fuente/total"}
 {"id": "3606ba991b8d827e", "url": "http://arxiv.org/abs/2611.17163v1", "source": "arxiv", "reason": "tope por fuente/total"}
 {"id": "d20cd89dc6d13fc5", "url": "http://arxiv.org/abs/2611.17015v1", "source": "arxiv", "reason": "tope por fuente/total"}
 {"id": "0027da79e8fcfc5c", "url": "https://doi.org/10.1038/s41564-026-02480-7", "source": "openalex", "reason": "tope por fuente/total"}
@@ -3029,3 +3162,26 @@
 {"id": "a8ce15df65ed9203", "url": "https://doi.org/10.21203/rs.3.rs-11864092/v1", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "e36f2a1e6e69bc0e", "url": "https://doi.org/10.63371/ic.v5.n4.a1928", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "15e1bf2f6b52139c", "url": "https://doi.org/10.1142/s2705109926300065", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "422bfc82b6542212", "url": "https://pubmed.ncbi.nlm.nih.gov/43107774/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "b8840edba5a3c8be", "url": "https://pubmed.ncbi.nlm.nih.gov/43106503/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "c75084db13842262", "url": "https://pubmed.ncbi.nlm.nih.gov/43107431/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "27a2ad3f686ef5e5", "url": "https://pubmed.ncbi.nlm.nih.gov/43108524/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "96aef410e9c5f13b", "url": "https://pubmed.ncbi.nlm.nih.gov/43107689/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "197bda5a044fe8f8", "url": "https://pubmed.ncbi.nlm.nih.gov/43107863/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "5256fc09f2c20714", "url": "https://pubmed.ncbi.nlm.nih.gov/43107432/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "cd586ca30be94acd", "url": "https://doi.org/10.64898/2026.11.19.26368547", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "89070c7e225139e5", "url": "http://arxiv.org/abs/2611.37935v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "2783cde48fe1dd1c", "url": "http://arxiv.org/abs/2611.37876v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "f237072ddaedbf80", "url": "http://arxiv.org/abs/2611.37938v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "2783cde48fe1dd1c", "url": "http://arxiv.org/abs/2611.37876v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "bbc94aaa54fab94f", "url": "http://arxiv.org/abs/2611.37801v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "f237072ddaedbf80", "url": "http://arxiv.org/abs/2611.37938v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "89070c7e225139e5", "url": "http://arxiv.org/abs/2611.37935v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "f237072ddaedbf80", "url": "http://arxiv.org/abs/2611.37938v1", "source": "arxiv", "reason": "tope por fuente/total"}
+{"id": "5d90d00606b8e2be", "url": "https://doi.org/10.1016/j.isci.2026.118291", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "6e651c37a2239d9a", "url": "https://doi.org/10.7150/thno.132995", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "57e52611df64332d", "url": "https://doi.org/10.1113/jp289980", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "ef414057bfe0aae0", "url": "https://doi.org/10.9781/ijimai.2026.2237", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "5d90d00606b8e2be", "url": "https://doi.org/10.1016/j.isci.2026.118291", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "9225d449d9259125", "url": "https://doi.org/10.1002/14651858.cd016421", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "5db1cb2ab1f0a8c7", "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss", "source": "stat", "reason": "tope por fuente/total"}
