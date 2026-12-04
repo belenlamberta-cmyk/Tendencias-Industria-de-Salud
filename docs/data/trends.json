@@ -1,32 +1,32 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T11:46:23+00:00",
-  "raw_items": 4029,
+  "generated_at": "2026-12-04T10:29:00+00:00",
+  "raw_items": 4234,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
   "items_processed_by_claude": 83,
-  "trends_proposed": 333,
-  "trends_verified": 272,
+  "trends_proposed": 335,
+  "trends_verified": 274,
   "verification": {
    "quitado": 2,
    "marcado": 8
   },
   "sources_raw": {
-   "pubmed": 815,
-   "medrxiv": 443,
-   "arxiv": 1300,
-   "openalex": 995,
-   "clinicaltrials": 202,
-   "stat": 179,
+   "pubmed": 841,
+   "medrxiv": 468,
+   "arxiv": 1400,
+   "openalex": 1026,
+   "clinicaltrials": 210,
+   "stat": 194,
    "ema_news": 12,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-03T11:46:15+00:00",
+   "run_at": "2026-12-04T10:28:51+00:00",
    "days": 7,
-   "nuevos": 258,
+   "nuevos": 205,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -61,12 +61,12 @@
     {
      "source": "pubmed",
      "ok": true,
-     "n": 122
+     "n": 121
     },
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 28
+     "n": 26
     },
     {
      "source": "arxiv",
@@ -76,7 +76,7 @@
     {
      "source": "openalex",
      "ok": true,
-     "n": 150
+     "n": 152
     },
     {
      "source": "clinicaltrials",
@@ -3349,6 +3349,29 @@
    "quote_es": null
   },
   {
+   "technology": "Biología sintética y biofundiciones",
+   "category": "biologia_sintetica",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 11 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Biofoundries have expanded the scale and design space of synthetic biology by combining laboratory automation with artificial intelligence-assisted protein engineering.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42743679/",
+   "source": "pubmed",
+   "title": "Cell-free systems as complementary Test layers for protein engineering in biofoundry workflows.",
+   "published": "2026",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "Terapias celulares (CAR-T)",
    "category": "edicion_genica_terapias",
    "horizon": "mediano",
@@ -4697,6 +4720,31 @@
   {
    "technology": "Aprendizaje automático y profundo aplicado a salud",
    "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 6 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Using methods such as deep learning and machine learning, the processed data will be analyzed to develop and test an AI-based model for the early detection and prediction of pathogen clusters in hospitals.",
+   "companies": [],
+   "countries": [],
+   "amounts": [
+    "€1.4 million"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07971574",
+   "source": "clinicaltrials",
+   "title": "Artificial Intelligence-Based Prediction of Relevant Pathogen Clusters in Neonatal Care",
+   "published": "2026-12-03",
+   "evidence_level": "registro oficial",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
    "horizon": "largo",
    "hype_phase": "Innovation Trigger",
    "justification": "Estimación por regla automática (sin IA), R8 preclinico: el texto menciona esta tecnología 2 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
@@ -5060,6 +5108,52 @@
    "title": "Single-Cell Gene Expression Heritability Informed by Genotype x Cell-Context Interactions",
    "published": "2026-11-25",
    "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Modelos fundacionales y de lenguaje en biología",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 11 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "We evaluated whether reasoning-capable large language models (LLMs) can support guideline-constrained PS4 evidence extraction from literature.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.64898/2026.02.18.26346543",
+   "source": "medrxiv",
+   "title": "Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature",
+   "published": "2026-11-27",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Modelos fundacionales y de lenguaje en biología",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+   "source": "stat",
+   "title": "STAT+: Hospital use of generative AI explodes, data show",
+   "published": "Thu, 03 Dec 2026 16:25:47 +0000",
+   "evidence_level": "prensa",
    "region": "global",
    "flags": [],
    "status": "verificado",
@@ -6428,54 +6522,6 @@
    "title_es": null,
    "resumen_es": null,
    "quote_es": null
-  },
-  {
-   "technology": "Aprendizaje automático y profundo aplicado a salud",
-   "category": "ia_descubrimiento",
-   "horizon": "mediano",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 5 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "The aim of this study is to develop and evaluate a machine learning model that automatically recognizes and segments the brachial plexus, subclavian artery, first rib, and pleura on standardized B-mode ultrasound images of the supraclavicular region.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://clinicaltrials.gov/study/NCT07970495",
-   "source": "clinicaltrials",
-   "title": "Deep Learning Segmentation of Supraclavicular Brachial Plexus Ultrasound Images",
-   "published": "2026-12-02",
-   "evidence_level": "registro oficial",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "Secuenciación de lecturas largas",
-   "category": "omicas",
-   "horizon": "corto",
-   "hype_phase": "Trough of Disillusionment",
-   "justification": "Estimación por regla automática (sin IA), R1 desilusion: el texto menciona esta tecnología 2 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Mutant VNTR alleles were reconstructed by Oxford Nanopore long-read sequencing.",
-   "companies": [
-    "Oxford Nanopore"
-   ],
-   "countries": [],
-   "amounts": [],
-   "url": "https://doi.org/10.64898/2026.10.28.26365901",
-   "source": "medrxiv",
-   "title": "The frameshifted VNTR length determines the kidney survival in ADTKD-MUC1",
-   "published": "2026-10-30",
-   "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": "La longitud del VNTR con cambio de marco determina la supervivencia renal en ADTKD-MUC1",
-   "resumen_es": "Preprint (sin revisión de pares) que usa secuenciación de lectura larga (Nanopore) para mostrar que la longitud de la proteína mutante MUC1 se asocia con la evolución de una enfermedad renal hereditaria. Relevante como ejemplo de secuenciación de lectura larga.",
-   "quote_es": "Los alelos mutantes del VNTR se reconstruyeron mediante secuenciación de lectura larga de Oxford Nanopore."
   }
  ]
 }
