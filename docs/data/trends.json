@@ -1,32 +1,32 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T10:16:08+00:00",
-  "raw_items": 4397,
+  "generated_at": "2026-12-07T10:43:17+00:00",
+  "raw_items": 4574,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
   "items_processed_by_claude": 83,
   "trends_proposed": 347,
-  "trends_verified": 284,
+  "trends_verified": 285,
   "verification": {
    "quitado": 2,
    "marcado": 8
   },
   "sources_raw": {
-   "pubmed": 915,
-   "medrxiv": 500,
-   "arxiv": 1400,
-   "openalex": 1064,
+   "pubmed": 931,
+   "medrxiv": 522,
+   "arxiv": 1500,
+   "openalex": 1095,
    "clinicaltrials": 219,
-   "stat": 203,
-   "ema_news": 13,
+   "stat": 210,
+   "ema_news": 14,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-06T10:15:54+00:00",
+   "run_at": "2026-12-07T10:43:03+00:00",
    "days": 7,
-   "nuevos": 67,
+   "nuevos": 177,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -66,7 +66,7 @@
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 29
+     "n": 25
     },
     {
      "source": "arxiv",
@@ -76,7 +76,7 @@
     {
      "source": "openalex",
      "ok": true,
-     "n": 150
+     "n": 158
     },
     {
      "source": "clinicaltrials",
@@ -5502,6 +5502,29 @@
    "source": "medrxiv",
    "title": "Provider attitudes toward precision medicine for brain arteriovenous malformations: a survey study",
    "published": "2026-11-29",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Gobernanza y privacidad de datos de salud",
+   "category": "regulacion_seguridad",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 7 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "http://arxiv.org/abs/2612.07943v1",
+   "source": "arxiv",
+   "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+   "published": "2026-12-04",
    "evidence_level": "preprint (sin revision de pares)",
    "region": "global",
    "flags": [],
