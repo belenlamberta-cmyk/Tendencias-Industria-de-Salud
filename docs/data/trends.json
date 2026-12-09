@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T10:29:15+00:00",
-  "raw_items": 4652,
+  "generated_at": "2026-12-09T11:07:47+00:00",
+  "raw_items": 4905,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
@@ -10,23 +10,23 @@
   "trends_verified": 283,
   "verification": {
    "quitado": 2,
-   "marcado": 8
+   "marcado": 10
   },
   "sources_raw": {
-   "pubmed": 965,
-   "medrxiv": 548,
-   "arxiv": 1500,
-   "openalex": 1097,
-   "clinicaltrials": 226,
-   "stat": 219,
+   "pubmed": 1008,
+   "medrxiv": 569,
+   "arxiv": 1600,
+   "openalex": 1163,
+   "clinicaltrials": 232,
+   "stat": 236,
    "ema_news": 14,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-08T10:29:04+00:00",
+   "run_at": "2026-12-09T11:07:32+00:00",
    "days": 7,
-   "nuevos": 78,
+   "nuevos": 253,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -61,23 +61,22 @@
     {
      "source": "pubmed",
      "ok": true,
-     "n": 127
+     "n": 99
     },
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 27
+     "n": 23
     },
     {
      "source": "arxiv",
-     "ok": false,
-     "n": 0,
-     "note": "TimeoutError: The read operation timed out"
+     "ok": true,
+     "n": 100
     },
     {
      "source": "openalex",
      "ok": true,
-     "n": 157
+     "n": 152
     },
     {
      "source": "clinicaltrials",
@@ -3630,6 +3629,56 @@
    "quote_es": null
   },
   {
+   "technology": "Terapia génica con vectores virales",
+   "category": "edicion_genica_terapias",
+   "horizon": "mediano",
+   "hype_phase": "Peak of Inflated Expectations",
+   "justification": "Estimación por regla automática (sin IA), R7 expectativas altas: el texto menciona esta tecnología 7 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "The discussion focuses on adenoviral, adeno-associated viral, lentiviral, retroviral, herpes simplex viral and virus-like particle delivery platforms, as well as non-viral nanocarriers.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.1039/d6na00727a",
+   "source": "openalex",
+   "title": "Translational nanotechnology for precision gene therapy delivery systems",
+   "published": "2027-01-01",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [
+    "fecha_futura"
+   ],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Edición génica CRISPR",
+   "category": "edicion_genica_terapias",
+   "horizon": "mediano",
+   "hype_phase": "Peak of Inflated Expectations",
+   "justification": "Estimación por regla automática (sin IA), R7 expectativas altas: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "This review examines the basic concepts underlying the design of nanocarriers for the delivery of plasmid DNA, mRNA, siRNA, and the CRISPR-Cas genome editing system.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.1039/d6na00727a",
+   "source": "openalex",
+   "title": "Translational nanotechnology for precision gene therapy delivery systems",
+   "published": "2027-01-01",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [
+    "fecha_futura"
+   ],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "Terapias celulares (CAR-T)",
    "category": "edicion_genica_terapias",
    "horizon": "mediano",
@@ -4953,29 +5002,6 @@
    "quote_es": null
   },
   {
-   "technology": "Edición génica CRISPR",
-   "category": "edicion_genica_terapias",
-   "horizon": "mediano",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 5 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "MOTIVATION: We developed GENETH'OFF, a flexible single-command versatile Snakemake workflow designed for the comprehensive analysis of CRISPR/Cas9 related OFF-targets genomic positions from GUIDE-Seq derived protocols.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://doi.org/10.1093/bioinformatics/btag898",
-   "source": "openalex",
-   "title": "GENETH’OFF: a flexible workflow for genome wide profiling of CRISPR/Cas off targets",
-   "published": "2026-11-30",
-   "evidence_level": "revisado por pares",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
    "technology": "Aprendizaje automático y profundo aplicado a salud",
    "category": "ia_descubrimiento",
    "horizon": "mediano",
@@ -5527,6 +5553,52 @@
    "title": "GA-SeqNet: Sequential Deep Learning for Predicting Geographic Atrophy Onset and Progression to Central Involvement",
    "published": "2026-12-01",
    "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 6 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Chronic disease risk predictions will then be evaluated via machine learning based on these physical activity levels and step counts.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://clinicaltrials.gov/study/NCT07845084",
+   "source": "clinicaltrials",
+   "title": "Prediction of Chronic Disease Using Explainable Hybrid Machine Learning",
+   "published": "2026-12-08",
+   "evidence_level": "registro oficial",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "[Fase: s/d; Estado: RECRUITING] International registry for cancer patients evaluating the feasibility and clinical utility of an Artificial Intelligence-based precision oncology clinical trial matching tool, powered by a virtual tumor boards (VTB) program, and its clinical impact on pts with",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://clinicaltrials.gov/study/NCT03452774",
+   "source": "clinicaltrials",
+   "title": "SYNERGY-AI: Artificial Intelligence Based Precision Oncology Clinical Trial Matching and Registry",
+   "published": "2026-12-08",
+   "evidence_level": "registro oficial",
    "region": "global",
    "flags": [],
    "status": "verificado",
@@ -6571,29 +6643,6 @@
    "quote_es": null
   },
   {
-   "technology": "Transcriptómica y ómicas espaciales",
-   "category": "omicas",
-   "horizon": "mediano",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 6 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "We developed SCATTER to estimate cell-type proportions and relative expression profiles for each cell type at each spot from spatial transcriptomic counts, coordinates, and annotated single-cell reference data.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "http://arxiv.org/abs/2611.34798v1",
-   "source": "arxiv",
-   "title": "Resolving cell states in spatial transcriptomics with SCATTER",
-   "published": "2026-11-25",
-   "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
    "technology": "Aprendizaje automático y profundo aplicado a salud",
    "category": "ia_descubrimiento",
    "horizon": "mediano",
@@ -6676,54 +6725,6 @@
    "source": "medrxiv",
    "title": "Mechanistic Assessment of Norepinephrine Therapy versus Angiotensin-II on Organ Function in Septic Shock (MANTRA): Study Protocol for a multicenter open-label randomized trial",
    "published": "2026-11-23",
-   "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "Secuenciación de célula única",
-   "category": "omicas",
-   "horizon": "mediano",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Here, we applied Xenium single-cell spatial transcriptomics to whole-skin sections from AK (n = 2) and cSCC (n = 2) patients to map key transitions in cSCC development.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://doi.org/10.64898/2026.11.21.26368487",
-   "source": "medrxiv",
-   "title": "Mapping the Spatial and Single-Cell Architecture of Cutaneous Squamous Cell Carcinoma Progression",
-   "published": "2026-11-23",
-   "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "Aprendizaje automático y profundo aplicado a salud",
-   "category": "ia_descubrimiento",
-   "horizon": "mediano",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 3 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "At-home ankle and wrist accelerometry and machine learning capture motor impairment and disease progression in ataxia-telangiectasia",
-   "companies": [
-    "Google"
-   ],
-   "countries": [],
-   "amounts": [],
-   "url": "https://doi.org/10.64898/2026.11.21.26368661",
-   "source": "medrxiv",
-   "title": "At-home ankle and wrist accelerometry and machine learning capture motor impairment and disease progression in ataxia-telangiectasia",
-   "published": "2026-11-24",
    "evidence_level": "preprint (sin revision de pares)",
    "region": "global",
    "flags": [],
