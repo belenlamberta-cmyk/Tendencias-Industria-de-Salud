@@ -1,32 +1,32 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T11:07:47+00:00",
-  "raw_items": 4905,
+  "generated_at": "2026-12-10T11:02:59+00:00",
+  "raw_items": 5092,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
   "items_processed_by_claude": 83,
-  "trends_proposed": 349,
-  "trends_verified": 283,
+  "trends_proposed": 350,
+  "trends_verified": 284,
   "verification": {
    "quitado": 2,
    "marcado": 10
   },
   "sources_raw": {
-   "pubmed": 1008,
-   "medrxiv": 569,
-   "arxiv": 1600,
+   "pubmed": 1043,
+   "medrxiv": 598,
+   "arxiv": 1700,
    "openalex": 1163,
-   "clinicaltrials": 232,
-   "stat": 236,
+   "clinicaltrials": 241,
+   "stat": 250,
    "ema_news": 14,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-09T11:07:32+00:00",
+   "run_at": "2026-12-10T11:02:45+00:00",
    "days": 7,
-   "nuevos": 253,
+   "nuevos": 187,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -61,12 +61,12 @@
     {
      "source": "pubmed",
      "ok": true,
-     "n": 99
+     "n": 101
     },
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 23
+     "n": 29
     },
     {
      "source": "arxiv",
@@ -75,8 +75,9 @@
     },
     {
      "source": "openalex",
-     "ok": true,
-     "n": 152
+     "ok": false,
+     "n": 0,
+     "note": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
      "source": "clinicaltrials",
@@ -3750,6 +3751,56 @@
    "quote_es": null
   },
   {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Anyone with the same data can repeat the analyses without artificial intelligence.",
+   "companies": [],
+   "countries": [
+    "Italy"
+   ],
+   "amounts": [],
+   "url": "https://doi.org/10.64898/2026.12.01.26369407",
+   "source": "medrxiv",
+   "title": "Artificial intelligence-assisted pharmacoepidemiology in pregnancy: a privacy-preserving workflow for bias control in a national primary-care database",
+   "published": "2026-12-03",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Gobernanza y privacidad de datos de salud",
+   "category": "regulacion_seguridad",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 3 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Artificial intelligence-assisted pharmacoepidemiology in pregnancy: a privacy-preserving workflow for bias control in a national primary-care database",
+   "companies": [],
+   "countries": [
+    "Italy"
+   ],
+   "amounts": [],
+   "url": "https://doi.org/10.64898/2026.12.01.26369407",
+   "source": "medrxiv",
+   "title": "Artificial intelligence-assisted pharmacoepidemiology in pregnancy: a privacy-preserving workflow for bias control in a national primary-care database",
+   "published": "2026-12-03",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "Secuenciación de célula única",
    "category": "omicas",
    "horizon": "largo",
@@ -6702,29 +6753,6 @@
    "source": "medrxiv",
    "title": "Exon Proteogenomic Abundance Predicts Advanced Heart Failure in Titin Cardiomyopathy",
    "published": "2026-11-21",
-   "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "Medicina de precisión y farmacogenómica",
-   "category": "ensayos_precision",
-   "horizon": "corto",
-   "hype_phase": "Trough of Disillusionment",
-   "justification": "Estimación por regla automática (sin IA), R1 desilusion: el texto menciona esta tecnología 2 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Secondary mechanistic outcomes include serial RAAS biomarkers (prorenin, soluble prorenin receptor, angiotensinogen, ACE, ACE2, Ang-II, angiotensin-(1-7), aldosterone, and DPP3), immune measures (ex vivo monocyte function, monocyte gene expression, plasma cytokines), and organ injury biomarkers.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://doi.org/10.64898/2026.09.12.26362906",
-   "source": "medrxiv",
-   "title": "Mechanistic Assessment of Norepinephrine Therapy versus Angiotensin-II on Organ Function in Septic Shock (MANTRA): Study Protocol for a multicenter open-label randomized trial",
-   "published": "2026-11-23",
    "evidence_level": "preprint (sin revision de pares)",
    "region": "global",
    "flags": [],
