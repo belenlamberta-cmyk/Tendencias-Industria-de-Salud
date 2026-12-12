@@ -1,32 +1,32 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T11:01:11+00:00",
-  "raw_items": 5328,
+  "generated_at": "2026-12-12T10:40:40+00:00",
+  "raw_items": 5409,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
   "items_processed_by_claude": 83,
   "trends_proposed": 351,
-  "trends_verified": 285,
+  "trends_verified": 289,
   "verification": {
    "quitado": 2,
    "marcado": 10
   },
   "sources_raw": {
-   "pubmed": 1079,
-   "medrxiv": 618,
+   "pubmed": 1115,
+   "medrxiv": 638,
    "arxiv": 1800,
    "openalex": 1224,
-   "clinicaltrials": 245,
-   "stat": 265,
-   "ema_news": 14,
+   "clinicaltrials": 257,
+   "stat": 275,
+   "ema_news": 17,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-11T11:01:01+00:00",
+   "run_at": "2026-12-12T10:40:23+00:00",
    "days": 7,
-   "nuevos": 236,
+   "nuevos": 81,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -61,12 +61,12 @@
     {
      "source": "pubmed",
      "ok": true,
-     "n": 99
+     "n": 100
     },
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 22
+     "n": 24
     },
     {
      "source": "arxiv",
@@ -75,8 +75,9 @@
     },
     {
      "source": "openalex",
-     "ok": true,
-     "n": 151
+     "ok": false,
+     "n": 0,
+     "note": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
      "source": "clinicaltrials",
@@ -97,7 +98,7 @@
     {
      "source": "ema_news",
      "ok": true,
-     "n": 8
+     "n": 11
     },
     {
      "source": "who_news",
@@ -2271,6 +2272,52 @@
    "quote_es": null
   },
   {
+   "technology": "Integración multi-ómica",
+   "category": "omicas",
+   "horizon": "mediano",
+   "hype_phase": "Peak of Inflated Expectations",
+   "justification": "Estimación por regla automática (sin IA), R7 expectativas altas: el texto menciona esta tecnología 5 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "The rapid progress in machine learning (ML) and multi-omics technologies offers unprecedented promise to model complex diseases and improve clinical decision-making, but without a clear principled framework, we risk building models that are inconsistent and unusable in scientific discovery.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43173209/",
+   "source": "pubmed",
+   "title": "Practical guidance for multi-omics machine learning modelling.",
+   "published": "2026",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Peak of Inflated Expectations",
+   "justification": "Estimación por regla automática (sin IA), R7 expectativas altas: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "The rapid progress in machine learning (ML) and multi-omics technologies offers unprecedented promise to model complex diseases and improve clinical decision-making, but without a clear principled framework, we risk building models that are inconsistent and unusable in scientific discovery.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43173209/",
+   "source": "pubmed",
+   "title": "Practical guidance for multi-omics machine learning modelling.",
+   "published": "2026",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "IA para descubrimiento de fármacos",
    "category": "ia_descubrimiento",
    "horizon": "mediano",
@@ -2941,6 +2988,52 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43140810/",
    "source": "pubmed",
    "title": "Role of Biological Technology and Information Technology Integration in Lung Cancer.",
+   "published": "2026",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Medicina de precisión y farmacogenómica",
+   "category": "ensayos_precision",
+   "horizon": "mediano",
+   "hype_phase": "Slope of Enlightenment",
+   "justification": "Estimación por regla automática (sin IA), R9 desafios: el texto menciona esta tecnología 11 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "A literature search of Scopus, MEDLINE and Web of Science was conducted using the terms pharmacogenomics, pharmacokinetics, pharmacodynamics, personalized medicine, artificial intelligence, genotype-phenotype and drug-drug interaction, restricted to English-language reports of human studies published between 2006 and 2026.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169082/",
+   "source": "pubmed",
+   "title": "Empowering Pharmacogenomics With Artificial Intelligence and Its Significance in Personalized Medicine.",
+   "published": "2026",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Slope of Enlightenment",
+   "justification": "Estimación por regla automática (sin IA), R9 desafios: el texto menciona esta tecnología 7 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Artificial intelligence (AI) tools, including machine learning (ML) and deep learning (DL), have been proposed as a means of addressing persistent obstacles to implementation: ethnic and population-level genetic diversity, genotype-phenotype discordance and knowledge gaps among prescribers.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169082/",
+   "source": "pubmed",
+   "title": "Empowering Pharmacogenomics With Artificial Intelligence and Its Significance in Personalized Medicine.",
    "published": "2026",
    "evidence_level": "revisado por pares",
    "region": "global",
