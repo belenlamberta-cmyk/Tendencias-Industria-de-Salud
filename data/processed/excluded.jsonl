@@ -3589,6 +3589,32 @@
 {"id": "fea17f51c7378eab", "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss", "source": "stat", "reason": "score 0 < 2"}
 {"id": "919810d757fb5357", "url": "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting", "source": "ema_news", "reason": "score 0 < 2"}
 {"id": "6e7c88f56fe04b84", "url": "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation", "source": "ema_news", "reason": "score 0 < 2"}
+{"id": "f8f20568475c66cf", "url": "https://pubmed.ncbi.nlm.nih.gov/43179215/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "38ae2ab4369cde91", "url": "https://pubmed.ncbi.nlm.nih.gov/43180443/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "d535936f22967d3e", "url": "https://pubmed.ncbi.nlm.nih.gov/43180527/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "8367211615c5928d", "url": "https://pubmed.ncbi.nlm.nih.gov/43178904/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "557ef7704a12662a", "url": "https://pubmed.ncbi.nlm.nih.gov/43180111/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "53280fa35a882ac1", "url": "https://pubmed.ncbi.nlm.nih.gov/43179323/", "source": "pubmed", "reason": "score 0 < 2"}
+{"id": "358eb99b3f26f14c", "url": "https://pubmed.ncbi.nlm.nih.gov/43179237/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "8bf14324cb59cc71", "url": "https://pubmed.ncbi.nlm.nih.gov/43180389/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "a02d3bb915b4b740", "url": "https://doi.org/10.64898/2026.02.25.26344759", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "bef4f3d18d95594f", "url": "https://doi.org/10.64898/2026.12.04.26369668", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "0efa053b021987e4", "url": "https://doi.org/10.64898/2026.12.06.26369142", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "e2f2e48b072ec3f4", "url": "https://doi.org/10.64898/2026.12.04.26369680", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "7daf7b62207697cd", "url": "https://doi.org/10.64898/2026.12.04.26369653", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "4e13dc98b0fa74a8", "url": "https://doi.org/10.64898/2026.12.04.26369618", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "2d9b9f3fda07ade2", "url": "https://doi.org/10.64898/2026.12.04.26369673", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "c90e881a2239bf78", "url": "https://doi.org/10.64898/2026.12.05.26369631", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "8bbf6521ebcbf585", "url": "https://doi.org/10.64898/2026.12.04.26369652", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "0bdfbe8854f8ce8e", "url": "https://doi.org/10.64898/2026.12.04.26369644", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "5b5264d8cea03a6c", "url": "https://doi.org/10.64898/2026.12.04.26369678", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "93a41dd95c8f340a", "url": "https://doi.org/10.64898/2026.12.04.26369666", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "e506b611364b99b7", "url": "https://doi.org/10.64898/2026.12.04.26369665", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "41d5accb77a158b3", "url": "https://doi.org/10.64898/2026.12.04.26369600", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "ce6175c073f026fe", "url": "https://doi.org/10.64898/2026.12.04.26369656", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "28509fcd2e82d46a", "url": "https://doi.org/10.64898/2026.07.20.26358454", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "0beb3aa558adb171", "url": "https://doi.org/10.64898/2026.05.06.26352560", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "bfb875621e8acfce", "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss", "source": "stat", "reason": "score 1 < 2"}
 {"id": "69a6e3687bd6d52b", "url": "https://pubmed.ncbi.nlm.nih.gov/43126329/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "69a6e3687bd6d52b", "url": "https://pubmed.ncbi.nlm.nih.gov/43126329/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "8f027e30047b1f29", "url": "https://pubmed.ncbi.nlm.nih.gov/42743679/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -3600,6 +3626,7 @@
 {"id": "541ca62ddc3b2fb6", "url": "https://pubmed.ncbi.nlm.nih.gov/43153743/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "541ca62ddc3b2fb6", "url": "https://pubmed.ncbi.nlm.nih.gov/43153743/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "6e46585a607d8bad", "url": "https://pubmed.ncbi.nlm.nih.gov/43164914/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "c4d0045bbaafe49b", "url": "https://pubmed.ncbi.nlm.nih.gov/43179219/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "e9336660cb396b7a", "url": "https://pubmed.ncbi.nlm.nih.gov/43023515/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "655dffc93d8277f8", "url": "https://pubmed.ncbi.nlm.nih.gov/42904475/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "3e564f0e067d2e9e", "url": "https://pubmed.ncbi.nlm.nih.gov/42876968/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -3734,6 +3761,8 @@
 {"id": "4c481d6fbfcf6106", "url": "https://doi.org/10.1038/s41467-026-79469-7", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "6407b2577247a6a5", "url": "https://pubmed.ncbi.nlm.nih.gov/43171209/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "f54b14a37cd26826", "url": "https://pubmed.ncbi.nlm.nih.gov/43168834/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "8046884602ab31ce", "url": "https://pubmed.ncbi.nlm.nih.gov/43180895/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "eab8b01e0a8a25fe", "url": "https://pubmed.ncbi.nlm.nih.gov/43178284/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "873bf7962cf77116", "url": "https://pubmed.ncbi.nlm.nih.gov/43018681/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "700027d3aae50505", "url": "https://pubmed.ncbi.nlm.nih.gov/43012712/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "b3423d11b30f0881", "url": "https://pubmed.ncbi.nlm.nih.gov/43022476/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -3954,6 +3983,7 @@
 {"id": "3a33670872a59d56", "url": "https://pubmed.ncbi.nlm.nih.gov/43172281/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "3b1b48cf260dd191", "url": "https://pubmed.ncbi.nlm.nih.gov/43172688/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "0716407c97da57ff", "url": "https://pubmed.ncbi.nlm.nih.gov/43171573/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "46d88823c5a77912", "url": "https://pubmed.ncbi.nlm.nih.gov/43178352/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "ae90bc5d4fcc97dd", "url": "https://pubmed.ncbi.nlm.nih.gov/43023242/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "53202683fe4c9905", "url": "https://pubmed.ncbi.nlm.nih.gov/43022808/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "0a3123763d3188b5", "url": "https://pubmed.ncbi.nlm.nih.gov/43021951/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -4333,6 +4363,9 @@
 {"id": "bef9aa910896d3ca", "url": "https://pubmed.ncbi.nlm.nih.gov/43174552/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "f1b2921594b7abd5", "url": "https://pubmed.ncbi.nlm.nih.gov/43171012/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "bf8a7cc48886b5b7", "url": "https://doi.org/10.64898/2026.12.03.26369615", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "c8f944075fb42e63", "url": "https://pubmed.ncbi.nlm.nih.gov/43179948/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "415689794b1fba9e", "url": "https://pubmed.ncbi.nlm.nih.gov/43179864/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "5ae9ba7f028d2a6c", "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss", "source": "stat", "reason": "tope por fuente/total"}
 {"id": "ac2674c7f8b10a2a", "url": "https://pubmed.ncbi.nlm.nih.gov/43022632/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "5c24ef8b4f471a31", "url": "https://pubmed.ncbi.nlm.nih.gov/43021680/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "cf7df34b3ae28db3", "url": "https://pubmed.ncbi.nlm.nih.gov/43020056/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -5157,3 +5190,19 @@
 {"id": "6c6f2740a4d93512", "url": "https://clinicaltrials.gov/study/NCT06802003", "source": "clinicaltrials", "reason": "tope por fuente/total"}
 {"id": "ae1ed2101a465acc", "url": "https://clinicaltrials.gov/study/NCT07723053", "source": "clinicaltrials", "reason": "tope por fuente/total"}
 {"id": "5c7940d76a2c881c", "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026", "source": "ema_news", "reason": "tope por fuente/total"}
+{"id": "ca738be650ff35cc", "url": "https://pubmed.ncbi.nlm.nih.gov/43180651/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "34dc47f928e9cd6c", "url": "https://pubmed.ncbi.nlm.nih.gov/43180056/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "d074c614113ffdd6", "url": "https://pubmed.ncbi.nlm.nih.gov/43179521/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "6c09a00d76127861", "url": "https://pubmed.ncbi.nlm.nih.gov/43180620/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "820b85cd8711fb22", "url": "https://pubmed.ncbi.nlm.nih.gov/43180332/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "e4d54775520dc7ed", "url": "https://pubmed.ncbi.nlm.nih.gov/43179472/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "321daccebec79ae5", "url": "https://pubmed.ncbi.nlm.nih.gov/43178941/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "630c686c9540b088", "url": "https://pubmed.ncbi.nlm.nih.gov/43180407/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "1e70acc399b66a47", "url": "https://doi.org/10.64898/2026.12.03.26369315", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "955eb462a88fb108", "url": "https://doi.org/10.64898/2026.12.01.26369442", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "0c38476e6ad657ff", "url": "https://doi.org/10.64898/2026.12.04.26369658", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "16dda49df8773700", "url": "https://doi.org/10.64898/2026.12.04.26369679", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "7c17618391afa3e7", "url": "https://doi.org/10.64898/2026.12.06.26369493", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "0e80f68097320d13", "url": "https://doi.org/10.64898/2026.12.04.26369078", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "21617ac07ecc0c54", "url": "https://doi.org/10.64898/2026.12.02.26369423", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "55a96518f05e528a", "url": "https://doi.org/10.64898/2026.08.03.26359608", "source": "medrxiv", "reason": "tope por fuente/total"}
