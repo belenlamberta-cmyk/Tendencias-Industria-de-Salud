@@ -1,32 +1,32 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T10:50:36+00:00",
-  "raw_items": 5458,
+  "generated_at": "2026-12-14T11:22:54+00:00",
+  "raw_items": 5661,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
   "items_processed_by_claude": 83,
-  "trends_proposed": 351,
-  "trends_verified": 289,
+  "trends_proposed": 353,
+  "trends_verified": 292,
   "verification": {
    "quitado": 2,
    "marcado": 10
   },
   "sources_raw": {
    "pubmed": 1137,
-   "medrxiv": 663,
-   "arxiv": 1800,
-   "openalex": 1224,
+   "medrxiv": 688,
+   "arxiv": 1900,
+   "openalex": 1296,
    "clinicaltrials": 257,
-   "stat": 277,
-   "ema_news": 17,
+   "stat": 282,
+   "ema_news": 18,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-13T10:50:25+00:00",
+   "run_at": "2026-12-14T11:22:38+00:00",
    "days": 7,
-   "nuevos": 49,
+   "nuevos": 203,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -60,13 +60,14 @@
     },
     {
      "source": "pubmed",
-     "ok": true,
-     "n": 99
+     "ok": false,
+     "n": 0,
+     "note": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 28
+     "n": 30
     },
     {
      "source": "arxiv",
@@ -75,9 +76,8 @@
     },
     {
      "source": "openalex",
-     "ok": false,
-     "n": 0,
-     "note": "HTTPError: HTTP Error 503: Service Unavailable"
+     "ok": true,
+     "n": 160
     },
     {
      "source": "clinicaltrials",
@@ -3818,6 +3818,33 @@
    "quote_es": null
   },
   {
+   "technology": "Secuenciación de lecturas largas",
+   "category": "omicas",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Waste-water based epidemiology (WBE) using Oxford Nanopore Technologies (ONT) sequencing has enabled high-resolution pathogen surveillance, detecting novel mutations and community-level prevalence.",
+   "companies": [
+    "Oxford Nanopore"
+   ],
+   "countries": [
+    "India"
+   ],
+   "amounts": [],
+   "url": "https://doi.org/10.64898/2026.12.04.26369635",
+   "source": "medrxiv",
+   "title": "A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India",
+   "published": "2026-12-07",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "Terapias celulares (CAR-T)",
    "category": "edicion_genica_terapias",
    "horizon": "mediano",
@@ -3930,6 +3957,52 @@
    "title": "Artificial intelligence-assisted pharmacoepidemiology in pregnancy: a privacy-preserving workflow for bias control in a national primary-care database",
    "published": "2026-12-03",
    "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Automatización de laboratorio y robótica",
+   "category": "automatizacion_lab",
+   "horizon": "mediano",
+   "hype_phase": "Slope of Enlightenment",
+   "justification": "Estimación por regla automática (sin IA), R9 desafios: el texto menciona esta tecnología 5 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Here, we present a Biofoundry-based automated pipeline using the CyBio FeliX robotic liquid handling platform to rapidly isolate plasmid DNA with minimal manual intervention.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.1021/acssynbio.6c00635",
+   "source": "openalex",
+   "title": "Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline",
+   "published": "2026-12-11",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Biología sintética y biofundiciones",
+   "category": "biologia_sintetica",
+   "horizon": "mediano",
+   "hype_phase": "Slope of Enlightenment",
+   "justification": "Estimación por regla automática (sin IA), R9 desafios: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Here, we present a Biofoundry-based automated pipeline using the CyBio FeliX robotic liquid handling platform to rapidly isolate plasmid DNA with minimal manual intervention.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.1021/acssynbio.6c00635",
+   "source": "openalex",
+   "title": "Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline",
+   "published": "2026-12-11",
+   "evidence_level": "revisado por pares",
    "region": "global",
    "flags": [],
    "status": "verificado",
@@ -5820,6 +5893,29 @@
    "quote_es": null
   },
   {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 2 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Using classical computer vision methods, deep learning, and Bayesian optimisation, our pipeline autonomously tunes up a singlet-triplet qubit and a pair of Loss-DiVincenzo qubits.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "http://arxiv.org/abs/2612.18874v1",
+   "source": "arxiv",
+   "title": "Fully autonomous tuning of a modular spin qubit tile",
+   "published": "2026-12-11",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "Biopsia líquida y ADN libre circulante",
    "category": "ensayos_precision",
    "horizon": "corto",
@@ -6846,29 +6942,6 @@
    "title": "Transcriptomic and Genomic Sequencing of South African Colorectal Cancer Patients Reveal Population-Specific Insights and Variants",
    "published": "2026-11-19",
    "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "Aprendizaje automático y profundo aplicado a salud",
-   "category": "ia_descubrimiento",
-   "horizon": "mediano",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 5 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "[Fase: s/d; Estado: RECRUITING] The integration of Artificial Intelligence (AI) in anesthesiology offers the potential to shift patient monitoring from reactive to predictive.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://clinicaltrials.gov/study/NCT07536230",
-   "source": "clinicaltrials",
-   "title": "Deep Learning Framework for Continuous Depth of Anesthesia Forecasting",
-   "published": "2026-11-25",
-   "evidence_level": "registro oficial",
    "region": "global",
    "flags": [],
    "status": "verificado",
