@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T04:26:40+00:00",
-  "raw_items": 5921,
+  "generated_at": "2026-12-16T19:32:20+00:00",
+  "raw_items": 6080,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
@@ -13,20 +13,20 @@
    "marcado": 10
   },
   "sources_raw": {
-   "pubmed": 1193,
+   "pubmed": 1218,
    "medrxiv": 713,
-   "arxiv": 2000,
-   "openalex": 1341,
-   "clinicaltrials": 268,
-   "stat": 302,
-   "ema_news": 21,
+   "arxiv": 2081,
+   "openalex": 1370,
+   "clinicaltrials": 278,
+   "stat": 315,
+   "ema_news": 22,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-16T04:26:23+00:00",
+   "run_at": "2026-12-16T19:32:07+00:00",
    "days": 7,
-   "nuevos": 260,
+   "nuevos": 159,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -61,7 +61,7 @@
     {
      "source": "pubmed",
      "ok": true,
-     "n": 98
+     "n": 94
     },
     {
      "source": "medrxiv",
@@ -76,7 +76,7 @@
     {
      "source": "openalex",
      "ok": true,
-     "n": 158
+     "n": 162
     },
     {
      "source": "clinicaltrials",
@@ -97,7 +97,7 @@
     {
      "source": "ema_news",
      "ok": true,
-     "n": 14
+     "n": 15
     },
     {
      "source": "who_news",
@@ -3163,6 +3163,52 @@
    "quote_es": null
   },
   {
+   "technology": "Biología sintética y biofundiciones",
+   "category": "biologia_sintetica",
+   "horizon": "mediano",
+   "hype_phase": "Slope of Enlightenment",
+   "justification": "Estimación por regla automática (sin IA), R9 desafios: el texto menciona esta tecnología 8 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Recent advances in microbial fermentation, enzymatic hydrolysis, metabolic engineering, and synthetic biology enable the conversion of lignocellulosic biomass, the most abundant organic carbon source into value-added products.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.24925/turjaf.v14i12.3710-3724.9335",
+   "source": "openalex",
+   "title": "Recent Advances in Biomass Valorization for Biotechnology: Integration of Synthetic Biology, Artificial Intelligence and Circular Bio-Economy",
+   "published": "2026-12-15",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Aprendizaje automático y profundo aplicado a salud",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Slope of Enlightenment",
+   "justification": "Estimación por regla automática (sin IA), R9 desafios: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "In the final section, current trends such as digitalization, artificial intelligence integration, and the expansion of the synthetic biology market along with the potential impacts of policy frameworks like the European Union's 2025 Bioeconomy Strategy are discussed.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.24925/turjaf.v14i12.3710-3724.9335",
+   "source": "openalex",
+   "title": "Recent Advances in Biomass Valorization for Biotechnology: Integration of Synthetic Biology, Artificial Intelligence and Circular Bio-Economy",
+   "published": "2026-12-15",
+   "evidence_level": "revisado por pares",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "Integración multi-ómica",
    "category": "omicas",
    "horizon": "mediano",
@@ -5189,52 +5235,6 @@
    "title": "Spatiotemporal Single-cell Atlas of Peri-implant Soft Tissue Healing",
    "published": "2026-11-25",
    "evidence_level": "registro oficial",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "Automatización de laboratorio y robótica",
-   "category": "automatizacion_lab",
-   "horizon": "largo",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R8 preclinico: el texto menciona esta tecnología 7 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Telerobotic and AI-assisted systems may help address this challenge, but it remains unclear how clinicians interact with different levels of autonomy and how autonomous navigation systems perform in clinically realistic environments.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://doi.org/10.21203/rs.3.rs-11729073/v1",
-   "source": "openalex",
-   "title": "Clinician-AI Collaboration in Endovascular Neurointerventions: In-Vitro User Study of Copilot Assistance Modes for Robotic Navigation Across the Autonomy Spectrum",
-   "published": "2026-11-25",
-   "evidence_level": "revisado por pares",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "IA para descubrimiento de fármacos",
-   "category": "ia_descubrimiento",
-   "horizon": "largo",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R8 preclinico: el texto menciona esta tecnología 2 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Telerobotic and AI-assisted systems may help address this challenge, but it remains unclear how clinicians interact with different levels of autonomy and how autonomous navigation systems perform in clinically realistic environments.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://doi.org/10.21203/rs.3.rs-11729073/v1",
-   "source": "openalex",
-   "title": "Clinician-AI Collaboration in Endovascular Neurointerventions: In-Vitro User Study of Copilot Assistance Modes for Robotic Navigation Across the Autonomy Spectrum",
-   "published": "2026-11-25",
-   "evidence_level": "revisado por pares",
    "region": "global",
    "flags": [],
    "status": "verificado",
