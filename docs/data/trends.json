@@ -1,32 +1,32 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T15:53:10+00:00",
-  "raw_items": 6506,
+  "generated_at": "2026-12-19T15:05:47+00:00",
+  "raw_items": 6584,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
   "items_processed_by_claude": 83,
-  "trends_proposed": 352,
-  "trends_verified": 287,
+  "trends_proposed": 351,
+  "trends_verified": 286,
   "verification": {
    "quitado": 2,
    "marcado": 10
   },
   "sources_raw": {
-   "pubmed": 1288,
-   "medrxiv": 758,
+   "pubmed": 1320,
+   "medrxiv": 780,
    "arxiv": 2281,
-   "openalex": 1434,
+   "openalex": 1454,
    "clinicaltrials": 296,
-   "stat": 343,
+   "stat": 347,
    "ema_news": 23,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-18T15:52:56+00:00",
+   "run_at": "2026-12-19T15:05:30+00:00",
    "days": 7,
-   "nuevos": 216,
+   "nuevos": 78,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -61,12 +61,12 @@
     {
      "source": "pubmed",
      "ok": true,
-     "n": 95
+     "n": 97
     },
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 25
+     "n": 24
     },
     {
      "source": "arxiv",
@@ -76,7 +76,7 @@
     {
      "source": "openalex",
      "ok": true,
-     "n": 163
+     "n": 154
     },
     {
      "source": "clinicaltrials",
@@ -6803,29 +6803,6 @@
    "title": "Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows",
    "published": "2026-11-16",
    "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": null,
-   "resumen_es": null,
-   "quote_es": null
-  },
-  {
-   "technology": "Aprendizaje automático y profundo aplicado a salud",
-   "category": "ia_descubrimiento",
-   "horizon": "corto",
-   "hype_phase": "Trough of Disillusionment",
-   "justification": "Estimación por regla automática (sin IA), R1 desilusion: el texto menciona esta tecnología 7 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Machine learning is a type of artificial intelligence that finds patterns in data.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "https://clinicaltrials.gov/study/NCT07918924",
-   "source": "clinicaltrials",
-   "title": "Predicting Extubation Failure Using Machine Learning",
-   "published": "2026-11-23",
-   "evidence_level": "registro oficial",
    "region": "global",
    "flags": [],
    "status": "verificado",
