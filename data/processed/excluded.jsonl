@@ -5091,6 +5091,39 @@
 {"id": "86ee81fa0b2f561d", "url": "https://openalex.org/W7220170831", "source": "openalex", "reason": "score 0 < 2"}
 {"id": "b490df124a794620", "url": "https://doi.org/10.48550/arxiv.2612.37887", "source": "openalex", "reason": "score 0 < 2"}
 {"id": "30305a46ec73a722", "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss", "source": "stat", "reason": "score 0 < 2"}
+{"id": "22736e8ae7425cb6", "url": "https://pubmed.ncbi.nlm.nih.gov/43242246/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "02c4b907434236bd", "url": "https://pubmed.ncbi.nlm.nih.gov/43241629/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "f07959e2d779370c", "url": "https://pubmed.ncbi.nlm.nih.gov/42849225/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "7ce18c71697734aa", "url": "https://doi.org/10.64898/2026.08.12.26360276", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "04364a99580bb88b", "url": "https://doi.org/10.1101/2025.10.30.25338964", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "29cfc8e852a906ef", "url": "https://doi.org/10.64898/2026.09.08.26362546", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "37100a1fce107913", "url": "https://doi.org/10.64898/2026.09.30.26364432", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "d471bb435e910e12", "url": "https://doi.org/10.64898/2026.08.30.26361738", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "22c8c99161b45a02", "url": "https://doi.org/10.64898/2026.05.26.26354116", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "943f30737567d2bb", "url": "https://doi.org/10.64898/2026.09.22.26363668", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "cf05790ea5b1d83f", "url": "https://doi.org/10.64898/2026.12.17.26370823", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "875c63421f67433f", "url": "https://doi.org/10.64898/2026.12.17.26370822", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "ed59d483bce39979", "url": "https://doi.org/10.64898/2026.12.16.26370710", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "6a475a0b11de415a", "url": "https://doi.org/10.64898/2026.12.18.26370939", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "e1ff88e0940c99f9", "url": "https://doi.org/10.64898/2026.12.20.26370714", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "a626fdf313794ed1", "url": "https://doi.org/10.64898/2026.12.18.26370839", "source": "medrxiv", "reason": "score 1 < 2"}
+{"id": "4a5cadd41e4eff11", "url": "https://doi.org/10.62184/in.jin010420262", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "6b6a10232abc1dec", "url": "https://doi.org/10.83249/r4xj-7q19", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "b17696dec656949e", "url": "https://doi.org/10.1111/jnc.70606", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "cd408b7299778188", "url": "https://doi.org/10.1038/s41467-026-80124-4", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "dc86aedb2f8f4f1a", "url": "https://doi.org/10.3389/froh.2026.1883029", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "b17696dec656949e", "url": "https://doi.org/10.1111/jnc.70606", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "2e68e5ac384f6264", "url": "https://doi.org/10.5281/zenodo.25259456", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "6b6a10232abc1dec", "url": "https://doi.org/10.83249/r4xj-7q19", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "e1e1a6e223b3fae7", "url": "https://doi.org/10.17613/k5n6d-3j870", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "ecec566caec44991", "url": "https://doi.org/10.1039/d6dd00345a", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "6508ce99ad0ac33e", "url": "https://doi.org/10.1042/ebc20260008", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "2a540b1d1989dbd4", "url": "https://doi.org/10.32604/or.2026.075665", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "7dab08eaed3a0902", "url": "https://openalex.org/W7254401544", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "7371a404874f882e", "url": "https://doi.org/10.58346/jowua.2026.i4.276", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "490e96fe3758e132", "url": "https://doi.org/10.1042/ebc20260005", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "606a35aab5657e41", "url": "https://doi.org/10.1002/alz71970_006343", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "b83d1dba6338a41f", "url": "https://pubmed.ncbi.nlm.nih.gov/43037917/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "de408fe5b6ebeabe", "url": "https://pubmed.ncbi.nlm.nih.gov/43043633/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "8791cfe88d335ed4", "url": "https://pubmed.ncbi.nlm.nih.gov/43057873/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "a772cd51a67eaf49", "url": "https://pubmed.ncbi.nlm.nih.gov/43064763/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -5214,6 +5247,8 @@
 {"id": "cff5eb27d62b32fd", "url": "https://pubmed.ncbi.nlm.nih.gov/43053306/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "f0b66d279c62c833", "url": "https://pubmed.ncbi.nlm.nih.gov/43057194/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "dc738665f125dfbe", "url": "https://pubmed.ncbi.nlm.nih.gov/43061968/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "171630c0fd750f8b", "url": "https://doi.org/10.61838/jhrlp.389", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "e976e15fa7946af9", "url": "https://doi.org/10.30493/das.2026.010708", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "4023b8e71a58f1fc", "url": "https://doi.org/10.1186/s13059-026-04349-8", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "e1fe0bec67d875fe", "url": "https://doi.org/10.25781/kaust-6hcog", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "7144b2eb4e97bce5", "url": "https://pubmed.ncbi.nlm.nih.gov/43065890/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -5324,6 +5359,7 @@
 {"id": "86f0fa9aabc2961a", "url": "https://pubmed.ncbi.nlm.nih.gov/43234942/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "772cae2c137631a1", "url": "https://pubmed.ncbi.nlm.nih.gov/43241269/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "e97a92f81bf9009b", "url": "https://pubmed.ncbi.nlm.nih.gov/43241117/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "7ebe3f96c36d6b0e", "url": "https://pubmed.ncbi.nlm.nih.gov/43241908/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "873bf7962cf77116", "url": "https://pubmed.ncbi.nlm.nih.gov/43018681/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "700027d3aae50505", "url": "https://pubmed.ncbi.nlm.nih.gov/43012712/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "b3423d11b30f0881", "url": "https://pubmed.ncbi.nlm.nih.gov/43022476/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -5608,6 +5644,9 @@
 {"id": "1c4590304ffcf1dc", "url": "https://pubmed.ncbi.nlm.nih.gov/42545795/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "438adc73f4e1d769", "url": "https://pubmed.ncbi.nlm.nih.gov/43237293/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "17e9f00f632de2af", "url": "https://doi.org/10.1177/02783649261511970", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "20891229a7faa069", "url": "https://pubmed.ncbi.nlm.nih.gov/43241958/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "6be51ac6e00a1c85", "url": "https://pubmed.ncbi.nlm.nih.gov/43241640/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "28f7e00da55c132d", "url": "https://doi.org/10.1093/pnasnexus/pgag452", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "ae90bc5d4fcc97dd", "url": "https://pubmed.ncbi.nlm.nih.gov/43023242/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "53202683fe4c9905", "url": "https://pubmed.ncbi.nlm.nih.gov/43022808/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "0a3123763d3188b5", "url": "https://pubmed.ncbi.nlm.nih.gov/43021951/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -5716,6 +5755,7 @@
 {"id": "8bad8aeb62506f57", "url": "https://pubmed.ncbi.nlm.nih.gov/43050811/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "3036b3fcc523134f", "url": "https://pubmed.ncbi.nlm.nih.gov/43050685/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "f002d1498844430e", "url": "https://pubmed.ncbi.nlm.nih.gov/43049838/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "8b36fbef22e3a437", "url": "http://arxiv.org/abs/2611.24901v1", "source": "arxiv", "reason": "tope por fuente/total"}
 {"id": "78716286482d4dc4", "url": "http://arxiv.org/abs/2611.24764v1", "source": "arxiv", "reason": "tope por fuente/total"}
 {"id": "fa341c3910d0afdd", "url": "http://arxiv.org/abs/2611.24763v1", "source": "arxiv", "reason": "tope por fuente/total"}
 {"id": "bedb4799235ee02e", "url": "http://arxiv.org/abs/2611.24880v1", "source": "arxiv", "reason": "tope por fuente/total"}
@@ -6182,6 +6222,11 @@
 {"id": "f63363074b0668fd", "url": "https://doi.org/10.3389/fbinf.2026.1903772", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "32b19b053d68cf01", "url": "https://doi.org/10.1287/opre.2024.0984", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "af2a1ecf72b5512e", "url": "https://doi.org/10.1038/s44528-026-00053-y", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "34edd1c6c9fde563", "url": "https://pubmed.ncbi.nlm.nih.gov/43241978/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "578b711642431674", "url": "https://pubmed.ncbi.nlm.nih.gov/43142701/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "3808ba10f8cf00e3", "url": "https://doi.org/10.64898/2026.12.18.26370934", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "085212ee91d88188", "url": "https://doi.org/10.1042/ebc20260007", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "a97cb600b0abad86", "url": "https://doi.org/10.1109/tpami.2026.3767665", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "ac2674c7f8b10a2a", "url": "https://pubmed.ncbi.nlm.nih.gov/43022632/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "5c24ef8b4f471a31", "url": "https://pubmed.ncbi.nlm.nih.gov/43021680/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "cf7df34b3ae28db3", "url": "https://pubmed.ncbi.nlm.nih.gov/43020056/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -7334,3 +7379,15 @@
 {"id": "4632de453faaf608", "url": "https://doi.org/10.1039/d6sc07160k", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "b44dddcaf31bd03e", "url": "https://doi.org/10.48550/arxiv.2612.38216", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "80ee1775da1783e9", "url": "https://doi.org/10.1016/j.media.2026.104432", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "abfffdbfeeb13bc1", "url": "https://pubmed.ncbi.nlm.nih.gov/43242370/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "eff9712d3fb7b8ad", "url": "https://pubmed.ncbi.nlm.nih.gov/43242256/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "fab51cc9bc98da2a", "url": "https://pubmed.ncbi.nlm.nih.gov/43241876/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "e015879076e43b19", "url": "https://doi.org/10.64898/2026.11.26.26369069", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "953d56bf2bf454bb", "url": "https://doi.org/10.64898/2026.12.18.26370835", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "4e9e4843139c4e22", "url": "https://doi.org/10.64898/2026.12.19.26370946", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "7890af30a9ab168b", "url": "https://doi.org/10.64898/2026.12.18.26370845", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "c3af94405a20f57e", "url": "https://doi.org/10.64898/2026.12.17.26370780", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "2b832d8c8a62d7d2", "url": "https://doi.org/10.1038/s41698-026-01838-8", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "d5ee804a69727b3c", "url": "https://doi.org/10.1128/mra.00488-26", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "4a93831d809899b2", "url": "https://doi.org/10.32604/or.2026.082542", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "0affcf4279195d6b", "url": "https://doi.org/10.7554/elife.110803.4", "source": "openalex", "reason": "tope por fuente/total"}
