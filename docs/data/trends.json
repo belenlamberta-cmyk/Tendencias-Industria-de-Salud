@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T16:23:47+00:00",
-  "raw_items": 7668,
+  "generated_at": "2026-12-28T20:12:43+00:00",
+  "raw_items": 7710,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
@@ -13,20 +13,20 @@
    "marcado": 8
   },
   "sources_raw": {
-   "pubmed": 1530,
-   "medrxiv": 922,
+   "pubmed": 1543,
+   "medrxiv": 926,
    "arxiv": 2781,
-   "openalex": 1627,
-   "clinicaltrials": 310,
-   "stat": 391,
+   "openalex": 1636,
+   "clinicaltrials": 321,
+   "stat": 396,
    "ema_news": 24,
    "who_news": 83
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2026-12-27T16:23:32+00:00",
+   "run_at": "2026-12-28T20:12:24+00:00",
    "days": 7,
-   "nuevos": 25,
+   "nuevos": 42,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -61,7 +61,7 @@
     {
      "source": "pubmed",
      "ok": true,
-     "n": 91
+     "n": 87
     },
     {
      "source": "medrxiv",
@@ -76,7 +76,7 @@
     {
      "source": "openalex",
      "ok": true,
-     "n": 152
+     "n": 153
     },
     {
      "source": "clinicaltrials",
@@ -97,7 +97,7 @@
     {
      "source": "ema_news",
      "ok": true,
-     "n": 16
+     "n": 13
     },
     {
      "source": "who_news",

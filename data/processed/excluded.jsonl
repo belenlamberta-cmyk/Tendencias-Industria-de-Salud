@@ -5132,6 +5132,26 @@
 {"id": "769468d3144202c3", "url": "https://doi.org/10.5281/zenodo.25628875", "source": "openalex", "reason": "score 0 < 2"}
 {"id": "bd1d8edaffb1bb69", "url": "https://doi.org/10.5281/zenodo.25625686", "source": "openalex", "reason": "score 0 < 2"}
 {"id": "2d3a5a92a1112e9b", "url": "https://doi.org/10.5281/zenodo.25454514", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "c3c1c1e39a409045", "url": "https://pubmed.ncbi.nlm.nih.gov/43244092/", "source": "pubmed", "reason": "score 1 < 2"}
+{"id": "34a390492db19241", "url": "https://doi.org/10.64898/2026.12.18.26370892", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "b4119cbb548886b1", "url": "https://doi.org/10.64898/2026.12.18.26370919", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "397ae0bb58687cd0", "url": "https://doi.org/10.64898/2026.12.17.26370773", "source": "medrxiv", "reason": "score 0 < 2"}
+{"id": "c7a9e562db41503d", "url": "https://doi.org/10.1021/acsomega.6c06902", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "da760794e62a5b07", "url": "https://doi.org/10.17613/q5hk1-gm417", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "3debffa52e5ecd8e", "url": "https://doi.org/10.17613/3gr6r-dws23", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "e4e03db2a253eff0", "url": "https://doi.org/10.5281/zenodo.25616559", "source": "openalex", "reason": "score 0 < 2"}
+{"id": "0b8af0f7e1906cfd", "url": "https://doi.org/10.1016/j.ecolind.2026.116027", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "da760794e62a5b07", "url": "https://doi.org/10.17613/q5hk1-gm417", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "096a5ff685a3ee29", "url": "https://doi.org/10.17613/fqvxp-tcn22", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "3debffa52e5ecd8e", "url": "https://doi.org/10.17613/3gr6r-dws23", "source": "openalex", "reason": "score 1 < 2"}
+{"id": "f1a8e03a371350b9", "url": "https://clinicaltrials.gov/study/NCT08015228", "source": "clinicaltrials", "reason": "score 1 < 2"}
+{"id": "410e3cd4f0d384a9", "url": "https://clinicaltrials.gov/study/NCT00050310", "source": "clinicaltrials", "reason": "score 0 < 2"}
+{"id": "a48e48929bd4bcec", "url": "https://clinicaltrials.gov/study/NCT07330297", "source": "clinicaltrials", "reason": "score 1 < 2"}
+{"id": "a7edcf17075eb36c", "url": "https://clinicaltrials.gov/study/NCT08010730", "source": "clinicaltrials", "reason": "score 0 < 2"}
+{"id": "09e6652d0b0e4c8f", "url": "https://clinicaltrials.gov/study/NCT06852209", "source": "clinicaltrials", "reason": "score 1 < 2"}
+{"id": "2cda574730b7aa24", "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss", "source": "stat", "reason": "score 0 < 2"}
+{"id": "9c3a8f37c5f2d38a", "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss", "source": "stat", "reason": "score 1 < 2"}
+{"id": "1ecbd2afc19ca685", "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss", "source": "stat", "reason": "score 0 < 2"}
 {"id": "b83d1dba6338a41f", "url": "https://pubmed.ncbi.nlm.nih.gov/43037917/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "de408fe5b6ebeabe", "url": "https://pubmed.ncbi.nlm.nih.gov/43043633/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "8791cfe88d335ed4", "url": "https://pubmed.ncbi.nlm.nih.gov/43057873/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -5165,6 +5185,7 @@
 {"id": "e1bf0259840fd625", "url": "https://pubmed.ncbi.nlm.nih.gov/43197175/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "e88a5d9abf4083e8", "url": "https://pubmed.ncbi.nlm.nih.gov/43217996/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "6d19af15ab60e44c", "url": "https://pubmed.ncbi.nlm.nih.gov/43234279/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "1aec18d5f4d97307", "url": "https://pubmed.ncbi.nlm.nih.gov/43243667/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "e9336660cb396b7a", "url": "https://pubmed.ncbi.nlm.nih.gov/43023515/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "655dffc93d8277f8", "url": "https://pubmed.ncbi.nlm.nih.gov/42904475/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "3e564f0e067d2e9e", "url": "https://pubmed.ncbi.nlm.nih.gov/42876968/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -5370,6 +5391,9 @@
 {"id": "e97a92f81bf9009b", "url": "https://pubmed.ncbi.nlm.nih.gov/43241117/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "7ebe3f96c36d6b0e", "url": "https://pubmed.ncbi.nlm.nih.gov/43241908/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "c5896fac3e1242ed", "url": "https://pubmed.ncbi.nlm.nih.gov/43243560/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "90451fad3767ad9c", "url": "https://pubmed.ncbi.nlm.nih.gov/43244965/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "abd3f9bfdab7241b", "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "28fe3e47f4e7ef21", "url": "https://pubmed.ncbi.nlm.nih.gov/43244196/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "873bf7962cf77116", "url": "https://pubmed.ncbi.nlm.nih.gov/43018681/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "700027d3aae50505", "url": "https://pubmed.ncbi.nlm.nih.gov/43012712/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "b3423d11b30f0881", "url": "https://pubmed.ncbi.nlm.nih.gov/43022476/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -6243,6 +6267,16 @@
 {"id": "a97cb600b0abad86", "url": "https://doi.org/10.1109/tpami.2026.3767665", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "2ff42c7b4d343a15", "url": "https://pubmed.ncbi.nlm.nih.gov/43243421/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "b5adf52ab28a6068", "url": "https://pubmed.ncbi.nlm.nih.gov/43243095/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "49245494d1adcfab", "url": "https://pubmed.ncbi.nlm.nih.gov/43244515/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "c56a74cbf2b06d5e", "url": "https://pubmed.ncbi.nlm.nih.gov/43244857/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "8f719a6dd7f39b5f", "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "e1a451efd677a628", "url": "https://pubmed.ncbi.nlm.nih.gov/43219884/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "0ea331c6524c46f6", "url": "https://pubmed.ncbi.nlm.nih.gov/43244562/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "ecaa5be9223367c3", "url": "https://pubmed.ncbi.nlm.nih.gov/43244489/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "7ad1af4562f2c9c7", "url": "https://pubmed.ncbi.nlm.nih.gov/43244088/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "ad5e4cdafbf0fbe6", "url": "https://pubmed.ncbi.nlm.nih.gov/43243943/", "source": "pubmed", "reason": "tope por fuente/total"}
+{"id": "820f2a88a83166ff", "url": "https://doi.org/10.4070/kcj.2026.0007", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "6ee0dc706ac4682f", "url": "https://clinicaltrials.gov/study/NCT08009365", "source": "clinicaltrials", "reason": "tope por fuente/total"}
 {"id": "ac2674c7f8b10a2a", "url": "https://pubmed.ncbi.nlm.nih.gov/43022632/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "5c24ef8b4f471a31", "url": "https://pubmed.ncbi.nlm.nih.gov/43021680/", "source": "pubmed", "reason": "tope por fuente/total"}
 {"id": "cf7df34b3ae28db3", "url": "https://pubmed.ncbi.nlm.nih.gov/43020056/", "source": "pubmed", "reason": "tope por fuente/total"}
@@ -7416,3 +7450,11 @@
 {"id": "fb359f64fe902e1d", "url": "https://doi.org/10.1136/bmjopen-2026-119245", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "e94b18551118af8d", "url": "https://doi.org/10.60797/jbg.2026.34.1", "source": "openalex", "reason": "tope por fuente/total"}
 {"id": "8c40422191878608", "url": "https://doi.org/10.1145/3861038", "source": "openalex", "reason": "tope por fuente/total"}
+{"id": "ede93b79841d4118", "url": "https://doi.org/10.64898/2026.12.18.26370173", "source": "medrxiv", "reason": "tope por fuente/total"}
+{"id": "7bd2aa9b77ed39fd", "url": "https://clinicaltrials.gov/study/NCT08010925", "source": "clinicaltrials", "reason": "tope por fuente/total"}
+{"id": "bef9b58cbc0faa89", "url": "https://clinicaltrials.gov/study/NCT07543263", "source": "clinicaltrials", "reason": "tope por fuente/total"}
+{"id": "2457db838302d157", "url": "https://clinicaltrials.gov/study/NCT07398950", "source": "clinicaltrials", "reason": "tope por fuente/total"}
+{"id": "6e09dff764182fff", "url": "https://clinicaltrials.gov/study/NCT08009924", "source": "clinicaltrials", "reason": "tope por fuente/total"}
+{"id": "c4a9ebdc17f005ca", "url": "https://clinicaltrials.gov/study/NCT05371405", "source": "clinicaltrials", "reason": "tope por fuente/total"}
+{"id": "22a2f39c30010f41", "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss", "source": "stat", "reason": "tope por fuente/total"}
+{"id": "10e61ffd56e52a59", "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss", "source": "stat", "reason": "tope por fuente/total"}
