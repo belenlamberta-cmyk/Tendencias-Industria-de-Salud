@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T17:37:39+00:00",
-  "raw_items": 8441,
+  "generated_at": "2027-01-02T16:27:48+00:00",
+  "raw_items": 8483,
   "candidates": 250,
   "items_processed_by_llm": 0,
   "items_processed_by_rules": 250,
@@ -12,10 +12,10 @@
    "quitado": 2
   },
   "sources_raw": {
-   "pubmed": 1662,
-   "medrxiv": 1005,
+   "pubmed": 1667,
+   "medrxiv": 1028,
    "arxiv": 3181,
-   "openalex": 1747,
+   "openalex": 1761,
    "clinicaltrials": 331,
    "stat": 408,
    "ema_news": 24,
@@ -23,9 +23,9 @@
   },
   "models_used": {},
   "last_collection": {
-   "run_at": "2027-01-01T17:37:21+00:00",
+   "run_at": "2027-01-02T16:27:24+00:00",
    "days": 7,
-   "nuevos": 191,
+   "nuevos": 42,
    "fuentes": [
     {
      "source": "fierce_biotech",
@@ -65,7 +65,7 @@
     {
      "source": "medrxiv",
      "ok": true,
-     "n": 26
+     "n": 24
     },
     {
      "source": "arxiv",
@@ -75,7 +75,7 @@
     {
      "source": "openalex",
      "ok": true,
-     "n": 153
+     "n": 157
     },
     {
      "source": "clinicaltrials",
@@ -7283,6 +7283,52 @@
    "quote_es": null
   },
   {
+   "technology": "Proteómica y metabolómica",
+   "category": "omicas",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 5 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Cross-platform proteomic translation enabled PORTALS to generalize across Olink, SomaScan and mass spectrometry technologies.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.64898/2026.12.25.26371459",
+   "source": "medrxiv",
+   "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+   "published": "2026-12-27",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
+   "technology": "Modelos fundacionales y de lenguaje en biología",
+   "category": "ia_descubrimiento",
+   "horizon": "mediano",
+   "hype_phase": "Innovation Trigger",
+   "justification": "Estimación por regla automática (sin IA), R10 por defecto: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
+   "quote": "Here we present PORTALS, a survival-adapted tabular foundation model integrating clinical features and plasma proteomics for individualized ALS survival prediction.",
+   "companies": [],
+   "countries": [],
+   "amounts": [],
+   "url": "https://doi.org/10.64898/2026.12.25.26371459",
+   "source": "medrxiv",
+   "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+   "published": "2026-12-27",
+   "evidence_level": "preprint (sin revision de pares)",
+   "region": "global",
+   "flags": [],
+   "status": "verificado",
+   "method": "reglas",
+   "title_es": null,
+   "resumen_es": null,
+   "quote_es": null
+  },
+  {
    "technology": "Biopsia líquida y ADN libre circulante",
    "category": "ensayos_precision",
    "horizon": "corto",
@@ -7672,52 +7718,6 @@
    "title_es": "Teoría estocástica exacta de la autorregulación génica postranscripcional mediada por proteínas de unión a ARN",
    "resumen_es": "Preprint teórico que desarrolla un modelo matemático exacto de la autorregulación génica postranscripcional. Es un ensayo teórico sin aplicación directa; relevancia baja para un laboratorio de salud.",
    "quote_es": "Aquí desarrollamos una teoría exacta de la autorregulación génica postranscripcional, en la que la unión reversible entre proteína y ARNm modula tanto la traducción como la estabilidad del ARNm."
-  },
-  {
-   "technology": "Automatización de laboratorio y robótica",
-   "category": "automatizacion_lab",
-   "horizon": "largo",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R8 preclinico: el texto menciona esta tecnología 7 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Self-driving laboratories (SDLs) accelerate scientific research by integrating robotics, automated experimentation, and machine learning to execute experiments autonomously.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "http://arxiv.org/abs/2611.18496v1",
-   "source": "arxiv",
-   "title": "Toward Resilient Self-Driving Laboratories through Telerobotic Interventions",
-   "published": "2026-11-13",
-   "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": "Hacia laboratorios autónomos resilientes mediante intervenciones telerrobóticas",
-   "resumen_es": "Preprint que presenta una interfaz de teleoperación para que personas resuelvan fallas en laboratorios autónomos (self-driving labs). Es un desarrollo en etapa de investigación; relevante para automatización de laboratorio.",
-   "quote_es": "Los laboratorios autónomos (SDL) aceleran la investigación científica al integrar robótica, experimentación automatizada y aprendizaje automático para ejecutar experimentos de forma autónoma."
-  },
-  {
-   "technology": "Laboratorios autónomos",
-   "category": "automatizacion_lab",
-   "horizon": "largo",
-   "hype_phase": "Innovation Trigger",
-   "justification": "Estimación por regla automática (sin IA), R8 preclinico: el texto menciona esta tecnología 4 vez/veces con las palabras clave del catálogo. Horizonte y fase son heurísticos.",
-   "quote": "Self-driving laboratories (SDLs) accelerate scientific research by integrating robotics, automated experimentation, and machine learning to execute experiments autonomously.",
-   "companies": [],
-   "countries": [],
-   "amounts": [],
-   "url": "http://arxiv.org/abs/2611.18496v1",
-   "source": "arxiv",
-   "title": "Toward Resilient Self-Driving Laboratories through Telerobotic Interventions",
-   "published": "2026-11-13",
-   "evidence_level": "preprint (sin revision de pares)",
-   "region": "global",
-   "flags": [],
-   "status": "verificado",
-   "method": "reglas",
-   "title_es": "Hacia laboratorios autónomos resilientes mediante intervenciones telerrobóticas",
-   "resumen_es": "Preprint que presenta una interfaz de teleoperación para que personas resuelvan fallas en laboratorios autónomos (self-driving labs). Es un desarrollo en etapa de investigación; relevante para automatización de laboratorio.",
-   "quote_es": "Los laboratorios autónomos (SDL) aceleran la investigación científica al integrar robótica, experimentación automatizada y aprendizaje automático para ejecutar experimentos de forma autónoma."
   }
  ]
 }
